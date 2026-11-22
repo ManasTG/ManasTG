@@ -15,7 +15,8 @@ rclone sync '/run/media/krane/Local Disk 2/Manas/College' gdrive:college --progr
 ```bash
 rclone sync '/run/media/krane/Local Disk 2/Manas/College' gdrive:college --dry-run
 ```
-
+### To exclude
+--exclude ".venv/"
 ### Format of rclone
 ```bash
 rclone sync SOURCE DESTINATION
