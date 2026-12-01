@@ -18,7 +18,9 @@ A Media Player widget for KDE Plasma
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ManasTG&repo=ccatterina/plasmusic-toolbar&show_owner=true&theme=github_dark_dimmed)](https://github.com/ccatterina/plasmusic-toolbar)
 > feat: Add player selector for switching between MPRIS players #313 (June 2026) 
+
 > feat: Implement Copy Track Function (September 2026)
+
 > Docs: Add Contribution Guide (September 2026)
 
 ---
