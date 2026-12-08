@@ -109,7 +109,8 @@ Placement & Internship Tracking System
 
 ---
 
-
+<!--
 # 🎵 Currently Listening
 
 ![Now Playing](https://github-now-playing-neon.vercel.app/api/index)
+-->
