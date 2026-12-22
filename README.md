@@ -25,6 +25,33 @@ A Media Player widget for KDE Plasma
 
 ---
 
+# ♟️ Personal Projects
+
+<table>
+<tr>
+<td width="50%">
+  
+### github-now-playing (July '26)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ManasTG&repo=ManasTG/github-now-playing&description_lines_count=2&theme=github_dark_dimmed)](https://github.com/ManasTG/github-now-playing)
+
+> Github widget for README files to display music currently listening to .
+
+</td>
+<td width = "50%">
+
+### Empty Classroom Finder(September '26)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ManasTG&repo=ManasTG%2FEmptyClassroomFinder&theme=github_dark_dimmed)](https://github.com/ManasTG/EmptyClassroomFinder)
+
+> Find empty classrooms at IILM University with an automatically updated timetable.
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🎮 Game Development
 
 Projects related to game development.
@@ -50,32 +77,6 @@ Projects related to game development.
 </tr>
 </table>
 
----
-
-# ♟️ Other Projects
-
-<table>
-<tr>
-<td width="50%">
-  
-### github-now-playing (July '26)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ManasTG&repo=ManasTG/github-now-playing&description_lines_count=2&theme=github_dark_dimmed)](https://github.com/ManasTG/github-now-playing)
-
-> Github widget for README files to display music currently listening to .
-
-</td>
-<td width = "50%">
-
-### Empty Classroom Finder(September '26)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ManasTG&repo=ManasTG%2FEmptyClassroomFinder&theme=github_dark_dimmed)](https://github.com/ManasTG/EmptyClassroomFinder)
-
-> Find empty classrooms at IILM University with an automatically updated timetable.
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -107,9 +108,8 @@ Placement & Internship Tracking System
 </tr>
 </table>
 
----
+<!-- ---
 
-<!--
 # 🎵 Currently Listening
 
 ![Now Playing](https://github-now-playing-neon.vercel.app/api/index)
