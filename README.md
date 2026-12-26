@@ -108,9 +108,9 @@ Placement & Internship Tracking System
 </tr>
 </table>
 
-<!-- ---
+ ---
 
 # 🎵 Currently Listening
 
 ![Now Playing](https://github-now-playing-neon.vercel.app/api/index)
--->
+
